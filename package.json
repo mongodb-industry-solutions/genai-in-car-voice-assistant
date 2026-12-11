@@ -32,7 +32,7 @@
     "@leafygreen-ui/toggle": "^12.1.5",
     "@leafygreen-ui/tooltip": "^14.3.1",
     "@leafygreen-ui/typography": "^22.2.4",
-    "mongodb": "^7.3.0",
+    "mongodb": "^7.9.0",
     "next-ws": "^2.2.7",
     "js-logger": "^1.6.1",
     "next": "^15.5.28",
