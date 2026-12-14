@@ -10,12 +10,10 @@
     "prepare": "echo y | next-ws patch"
   },
   "dependencies": {
-    "@google/genai": "^2.8.0",
     "@google-cloud/speech": "^7.0.1",
     "@google-cloud/text-to-speech": "^6.0.1",
+    "@google/genai": "^2.8.0",
     "@journeyapps/wa-sqlite": "^1.2.2",
-    "@powersync/react": "^1.5.2",
-    "@powersync/web": "^1.17.0",
     "@leafygreen-ui/badge": "^10.2.4",
     "@leafygreen-ui/button": "^25.2.1",
     "@leafygreen-ui/code": "^20.2.7",
@@ -32,23 +30,27 @@
     "@leafygreen-ui/toggle": "^12.1.5",
     "@leafygreen-ui/tooltip": "^14.3.1",
     "@leafygreen-ui/typography": "^22.2.4",
-    "mongodb": "^7.3.0",
-    "next-ws": "^2.2.7",
+    "@powersync/react": "^1.5.2",
+    "@powersync/web": "^1.17.0",
     "js-logger": "^1.6.1",
-    "next": "^15.5.28",
+    "mongodb": "^7.9.0",
+    "next": "^15.5.29",
+    "next-ws": "^2.2.7",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "uuid": "^11.1.0",
-    "ws": "^8.18.1"
+    "ws": "^8.23.1"
   },
   "devDependencies": {
     "@eslint/eslintrc": "^3",
+    "@typescript-eslint/eslint-plugin": "^8.76.0",
+    "@typescript-eslint/parser": "^8.76.0",
     "eslint": "^9",
-    "eslint-config-next": "15.2.3",
+    "eslint-config-next": "^15.5.29",
     "license-checker": "^25.0.1"
   },
   "overrides": {
-    "postcss": ">=8.5.10",
+    "postcss": "^8.5.35",
     "gaxios": {
       "uuid": ">=11.1.1"
     }
