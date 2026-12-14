@@ -43,6 +43,8 @@
   },
   "devDependencies": {
     "@eslint/eslintrc": "^3",
+    "@typescript-eslint/eslint-plugin": "^8.76.0",
+    "@typescript-eslint/parser": "^8.76.0",
     "eslint": "^9",
     "eslint-config-next": "^15.5.29",
     "license-checker": "^25.0.1"
